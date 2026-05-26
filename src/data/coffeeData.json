@@ -1,0 +1,147 @@
+[
+  {
+    "id": "gayo",
+    "nama_daerah": "Gayo",
+    "provinsi": "Aceh",
+    "koordinat": { "lat": 4.63, "lng": 96.85 },
+    "mdpl": "1.200-1.700",
+    "suhu": "15-25°C",
+    "metode_proses": "Wet Hulled (Giling Basah)",
+    "deskripsi": "Dataran tinggi Gayo yang berkabut menghasilkan kopi dengan karakter rempah, cokelat gelap, dan body yang tebal. Metode giling basah khas Sumatra memberikan aroma earthy yang kuat.",
+    "rasa_singkat": "Kopi tebal dengan aroma rempah, cokelat gelap, dan sedikit nuansa tanah basah.",
+    "cocok_untuk": "Pemula yang ingin mencoba kopi bold khas Indonesia, tidak terlalu fruity, dan punya aftertaste panjang.",
+    "beginner_score": 3,
+    "first_cup": "Mulai dari V60 atau filter dengan rasio ringan supaya rasa rempah dan cokelatnya tetap bersih.",
+    "try_next": [
+      { "id": "toraja", "alasan": "Kalau suka karakter bold dan earthy yang lebih kompleks." },
+      { "id": "ciwidey", "alasan": "Kalau Gayo terasa terlalu berat dan ingin rasa lebih manis." }
+    ],
+    "preference_tags": ["bold", "rempah", "rendah_asam"],
+    "catatan_rasa": ["Cokelat Gelap", "Rempah", "Earthy"],
+    "saran_seduh": "V60 / Filter",
+    "roast_level": 4,
+    "profil_rasa": {
+      "Fruity": 4,
+      "Earthy": 9,
+      "Acidity": 5,
+      "Body": 8,
+      "Sweetness": 7
+    }
+  },
+  {
+    "id": "toraja",
+    "nama_daerah": "Toraja",
+    "provinsi": "Sulawesi Selatan",
+    "koordinat": { "lat": -3.05, "lng": 119.85 },
+    "mdpl": "1.400-1.900",
+    "suhu": "15-24°C",
+    "metode_proses": "Semi-Washed",
+    "deskripsi": "Kopi Toraja tumbuh di pegunungan Sulawesi dengan struktur rasa yang dalam: manis gula aren, herbal, dan lapisan tanah basah. Proses semi-washed memberikan complexity yang unik.",
+    "rasa_singkat": "Kopi bold dengan rasa manis gula aren, herbal, dan aroma earthy yang dalam.",
+    "cocok_untuk": "Pemula yang sudah nyaman dengan kopi tebal dan ingin mencoba rasa yang lebih kompleks.",
+    "beginner_score": 3,
+    "first_cup": "Mulai dari French Press untuk menangkap body tebal dan rasa herbalnya.",
+    "try_next": [
+      { "id": "gayo", "alasan": "Kalau ingin karakter bold yang lebih rempah dan cokelat." },
+      { "id": "bajawa", "alasan": "Kalau ingin body kaya dengan rasa cokelat-karamel." }
+    ],
+    "preference_tags": ["bold", "rempah", "rendah_asam"],
+    "catatan_rasa": ["Gula Aren", "Herbal", "Tembakau Manis"],
+    "saran_seduh": "French Press",
+    "roast_level": 4,
+    "profil_rasa": {
+      "Fruity": 5,
+      "Earthy": 8,
+      "Acidity": 6,
+      "Body": 9,
+      "Sweetness": 7
+    }
+  },
+  {
+    "id": "kintamani",
+    "nama_daerah": "Kintamani",
+    "provinsi": "Bali",
+    "koordinat": { "lat": -8.28, "lng": 115.37 },
+    "mdpl": "1.000-1.500",
+    "suhu": "18-26°C",
+    "metode_proses": "Natural Process",
+    "deskripsi": "Kebun kopi Kintamani tumbuh berdampingan dengan pohon jeruk di lereng Gunung Batur, menciptakan profil citrus yang cerah dan wangi bunga. Salah satu kopi Indonesia paling fruity.",
+    "rasa_singkat": "Kopi ringan dan segar dengan rasa citrus, bunga, dan manis madu.",
+    "cocok_untuk": "Pemula yang suka minuman segar, fruity, dan ingin tahu bahwa kopi tidak selalu pahit.",
+    "beginner_score": 4,
+    "first_cup": "Mulai dari V60 atau filter supaya rasa citrus dan floralnya terasa bersih.",
+    "try_next": [
+      { "id": "ciwidey", "alasan": "Kalau ingin rasa manis yang lebih lembut dan tidak seterang citrus." },
+      { "id": "bajawa", "alasan": "Kalau ingin beralih ke rasa cokelat-karamel yang lebih tebal." }
+    ],
+    "preference_tags": ["segar", "fruity", "filter"],
+    "catatan_rasa": ["Jeruk Mandarin", "Bunga Putih", "Madu"],
+    "saran_seduh": "V60 / Filter",
+    "roast_level": 1,
+    "profil_rasa": {
+      "Fruity": 9,
+      "Earthy": 3,
+      "Acidity": 8,
+      "Body": 5,
+      "Sweetness": 8
+    }
+  },
+  {
+    "id": "ciwidey",
+    "nama_daerah": "Ciwidey",
+    "provinsi": "Jawa Barat",
+    "koordinat": { "lat": -7.11, "lng": 107.49 },
+    "mdpl": "1.200-1.500",
+    "suhu": "17-25°C",
+    "metode_proses": "Honey Process",
+    "deskripsi": "Ciwidey di dataran tinggi Bandung Selatan memproduksi kopi Arabika Java Preanger dengan karakter manis madu, cokelat susu, dan sentuhan bunga yang lembut. Honey process memberikan sweetness yang menonjol.",
+    "rasa_singkat": "Kopi manis dan lembut dengan rasa madu, cokelat susu, dan aroma bunga ringan.",
+    "cocok_untuk": "Pemula yang ingin kopi ramah, manis, tidak terlalu berat, dan mudah dinikmati.",
+    "beginner_score": 5,
+    "first_cup": "Mulai dari Japanese iced atau V60 untuk rasa manis yang bersih dan menyegarkan.",
+    "try_next": [
+      { "id": "kintamani", "alasan": "Kalau ingin rasa yang lebih segar dan citrus." },
+      { "id": "bajawa", "alasan": "Kalau ingin rasa cokelat-karamel yang lebih tebal." }
+    ],
+    "preference_tags": ["manis", "cokelat", "filter", "rendah_asam"],
+    "catatan_rasa": ["Madu", "Cokelat Susu", "Bunga Lembut"],
+    "saran_seduh": "Espresso / Japanese Iced",
+    "roast_level": 2,
+    "profil_rasa": {
+      "Fruity": 6,
+      "Earthy": 5,
+      "Acidity": 6,
+      "Body": 7,
+      "Sweetness": 9
+    }
+  },
+  {
+    "id": "bajawa",
+    "nama_daerah": "Bajawa",
+    "provinsi": "Nusa Tenggara Timur",
+    "koordinat": { "lat": -8.79, "lng": 121.36 },
+    "mdpl": "1.100-1.600",
+    "suhu": "18-27°C",
+    "metode_proses": "Natural & Wet Hulled",
+    "deskripsi": "Kopi Bajawa dari lereng Gunung Inerie, Flores, dikenal dengan karakter cokelat, karamel, dan sentuhan rempah. Kombinasi metode natural dan wet hulled menciptakan body yang kaya.",
+    "rasa_singkat": "Kopi kaya rasa dengan cokelat, karamel, rempah, dan body yang cukup tebal.",
+    "cocok_untuk": "Pemula yang suka rasa manis-cokelat tapi ingin kopi yang sedikit lebih kuat.",
+    "beginner_score": 4,
+    "first_cup": "Mulai dari tubruk atau espresso-based untuk rasa cokelat-karamel yang lebih keluar.",
+    "try_next": [
+      { "id": "ciwidey", "alasan": "Kalau ingin rasa manis yang lebih ringan dan lembut." },
+      { "id": "toraja", "alasan": "Kalau ingin body lebih tebal dan nuansa herbal." }
+    ],
+    "preference_tags": ["manis", "cokelat", "bold", "tubruk"],
+    "catatan_rasa": ["Cokelat", "Karamel", "Rempah"],
+    "saran_seduh": "Espresso / Tubruk",
+    "roast_level": 3,
+    "profil_rasa": {
+      "Fruity": 6,
+      "Earthy": 7,
+      "Acidity": 5,
+      "Body": 8,
+      "Sweetness": 8
+    }
+  }
+]

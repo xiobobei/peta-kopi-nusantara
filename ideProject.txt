@@ -1,0 +1,32 @@
+[Halaman 1: Judul & Profil] Peta Kopi Nusantara: Eksplorasi Biji Kopi Lokal Lewat Teknologi Oleh: [Nama Lengkap Lu] Peran: Front-End Web Developer & UI/UX Enthusiast
+
+--------------------------------------------------------------------------------
+[Halaman 2: Prolog (Passion & Life Purpose)] Kopi Lebih Dari Sekadar Minuman Indonesia adalah salah satu penghasil kopi terbaik di dunia, mulai dari Gayo di ujung barat hingga Papua di ujung timur. Passion saya berakar pada pelestarian budaya dan apresiasi terhadap agrikultur lokal. Melalui proyek ini, life purpose saya adalah menggunakan teknologi agar kekayaan kopi Nusantara dan kerja keras para petani lokal bisa lebih dihargai serta mudah dipahami oleh masyarakat luas.
+
+--------------------------------------------------------------------------------
+[Halaman 3: The "Why" (Masalah & Solusi)] Menjembatani Jarak Edukasi Kopi
+Masalah: Banyak penikmat kopi pemula kebingungan dalam memilih biji kopi karena tidak memahami istilah teknis (seperti MDPL, suhu, dan proses pasca-panen) serta letak geografis yang sangat memengaruhi rasa.
+Solusi: Saya membangun Peta Kopi Nusantara, sebuah ensiklopedia berbasis peta interaktif (interactive map). Daripada membaca teks panjang yang membosankan, pengguna cukup menyentuh sebuah daerah di peta untuk melihat detail agrikultur dan profil rasa kopi dari daerah tersebut.
+
+--------------------------------------------------------------------------------
+[Halaman 4: Role & Thinking Process] Proses Berpikir & Keputusan Teknis Dalam proyek ini, saya berperan sebagai pengembang web (Web Developer) mulai dari tahap riset data hingga eksekusi kode.
+Mobile-First Design: Saya mendesain antarmuka dengan pendekatan mobile-first karena saya menyadari pengguna akan lebih banyak mengakses informasi ini melalui layar ponsel mereka.
+Visualisasi Data: Mengubah data teknis menjadi visual. Saya menerapkan Radar Chart (grafik jaring laba-laba) agar profil rasa (fruity, earthy, acidity) bisa dipahami hanya dalam satu detik.
+Kecepatan Adalah Kunci: Untuk mempercepat validasi purwarupa (MVP) tanpa mengorbankan performa, saya memutuskan tidak menggunakan database yang berat. Saya memanfaatkan JSON Mock Data sebagai basis informasi statis, sehingga website dapat diakses dengan sangat cepat dan mulus.
+
+--------------------------------------------------------------------------------
+[Halaman 5: Showcase (Visual & Akses)] Hasil Karya (Prototype) [Taruh 2 atau 3 gambar screenshot/tangkapan layar website lu di sini. Misalnya gambar peta keseluruhan, dan gambar saat detail kopi (radar chart & MDPL) muncul]
+Coba Langsung Aplikasinya: Akses purwarupa website saya di sini: [Masukkan Link Website Lu, pastikan bisa diklik]
+
+--------------------------------------------------------------------------------
+[Halaman 6: Epilog (Meaning of Success)] Definisi Kesuksesan Bagi saya, kesuksesan dari proyek ini bukanlah sekadar barisan kode yang berjalan tanpa celah. Kesuksesan sejati adalah ketika aplikasi sederhana ini mampu membuat seorang pengguna merasa terhubung dengan daerah yang tidak pernah mereka kunjungi, dan mendorong mereka untuk mencoba menyeduh single origin lokal di cangkir kopi mereka esok hari.
+
+--------------------------------------------------------------------------------
+Langkah Terakhir:
+Masukin teks di atas ke slide presentasi atau dokumen lu.
+Tambahin screenshot web-nya.
+Save as/Export ke bentuk PDF dan pastikan ukurannya di bawah 5MB.
+Terakhir, submit PDF lu dengan mendaftar di tautan resmi https://iosda.link/id/KaburAjaDulu/1337
+. Jangan lupa juga baca sekilas iosda.link/devacademyfaq
+ kalau ada pertanyaan-pertanyaan lain seputar pendaftaran yang masih lu bingungin.
+Semoga berhasil, bro! Sikat!
